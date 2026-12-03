@@ -4,7 +4,7 @@ A low-cost wearable device that warns the user about bad posture and detects fal
 It is worn on the upper back, reads a 6-axis IMU at 100 Hz on an STM32 NUCLEO-F401RE,
 and reports its state with LEDs, a buzzer and an OLED display.
 
-Microprocessors course project - Biruni University, Fall 2026
+
 
 ---
 
